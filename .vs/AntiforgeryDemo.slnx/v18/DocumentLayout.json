@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\AntiforgeryDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19256-655A-453B-8B94-F801B5CE14DD}|AntiforgeryDemo.csproj|c:\\users\\admin\\source\\repos\\antiforgerydemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC19256-655A-453B-8B94-F801B5CE14DD}|AntiforgeryDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBC19256-655A-453B-8B94-F801B5CE14DD}|AntiforgeryDemo.csproj|c:\\users\\admin\\source\\repos\\antiforgerydemo\\controllers\\antiforgerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBC19256-655A-453B-8B94-F801B5CE14DD}|AntiforgeryDemo.csproj|solutionrelative:controllers\\antiforgerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\AntiforgeryDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\AntiforgeryDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T15:12:30.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AntiforgeryController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\AntiforgeryDemo\\Controllers\\AntiforgeryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AntiforgeryController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\AntiforgeryDemo\\Controllers\\AntiforgeryController.cs",
+              "RelativeToolTip": "Controllers\\AntiforgeryController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCAAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T15:13:03.518Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
